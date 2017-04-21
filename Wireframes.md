@@ -9,5 +9,6 @@
 ## Alarm ringing page
 ![Alarm ringing page](https://github.com/codepath17/riseandshine/raw/master/wireframes/alarm_ringing_page.JPG)
 
+
 ## Daily summary page
 ![Daily Summary page](https://github.com/codepath17/riseandshine/raw/master/wireframes/summary_page.JPG)
