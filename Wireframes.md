@@ -1,5 +1,3 @@
-# Wireframes
-
 ## Alarms list page
 ![Alarms list page](https://github.com/codepath17/riseandshine/raw/master/wireframes/alarms_list_page.JPG)
 
